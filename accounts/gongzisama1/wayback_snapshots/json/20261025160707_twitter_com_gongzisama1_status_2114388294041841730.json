@@ -1,0 +1,368 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1701997020469399552",
+    "conversation_id": "2114388294041841730",
+    "created_at": "2026-10-25T16:07:07.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T17:07:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2114388294041841730"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/yuu00u00/statu…",
+          "end": 28,
+          "expanded_url": "https://twitter.com/yuu00u00/status/2113213381331345655",
+          "start": 5,
+          "url": "https://t.co/5cy1JS6Em6"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114388294041841730",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113213381331345655",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "帮转帮扩 https://t.co/5cy1JS6Em6"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 777,
+        "media_key": "3_2113213361995522048",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVOkW0BaIAAzBbR.jpg",
+        "width": 1290
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2113213361957769216",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVOkWz4aEAAGVvY.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1600,
+        "media_key": "3_2113213361957855232",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVOkWz4bYAAKNlM.jpg",
+        "width": 1600
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2113213361991430144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVOkW0AbsAAtVqJ.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1701997020469399552",
+        "conversation_id": "2114388294041841730",
+        "created_at": "2026-10-25T16:07:07.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T17:07:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114388294041841730"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/yuu00u00/statu…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/yuu00u00/status/2113213381331345655",
+              "start": 5,
+              "url": "https://t.co/5cy1JS6Em6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114388294041841730",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113213381331345655",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "帮转帮扩 https://t.co/5cy1JS6Em6"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113213361995522048",
+            "3_2113213361957769216",
+            "3_2113213361957855232",
+            "3_2113213361991430144"
+          ]
+        },
+        "author_id": "2071687393888112640",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2113213381331345655",
+        "created_at": "2026-10-22T10:18:26.000Z",
+        "display_text_range": [
+          0,
+          83
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T11:18:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113213381331345655"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ws7ojUi5Zq",
+              "end": 107,
+              "expanded_url": "https://x.com/yuu00u00/status/2113213381331345655/photo/1",
+              "media_key": "3_2113213361995522048",
+              "start": 84,
+              "url": "https://t.co/ws7ojUi5Zq"
+            },
+            {
+              "display_url": "pic.x.com/ws7ojUi5Zq",
+              "end": 107,
+              "expanded_url": "https://x.com/yuu00u00/status/2113213381331345655/photo/1",
+              "media_key": "3_2113213361957769216",
+              "start": 84,
+              "url": "https://t.co/ws7ojUi5Zq"
+            },
+            {
+              "display_url": "pic.x.com/ws7ojUi5Zq",
+              "end": 107,
+              "expanded_url": "https://x.com/yuu00u00/status/2113213381331345655/photo/1",
+              "media_key": "3_2113213361957855232",
+              "start": 84,
+              "url": "https://t.co/ws7ojUi5Zq"
+            },
+            {
+              "display_url": "pic.x.com/ws7ojUi5Zq",
+              "end": 107,
+              "expanded_url": "https://x.com/yuu00u00/status/2113213381331345655/photo/1",
+              "media_key": "3_2113213361991430144",
+              "start": 84,
+              "url": "https://t.co/ws7ojUi5Zq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113213381331345655",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113213361995522048"
+          },
+          {
+            "media_key": "3_2113213361957769216"
+          },
+          {
+            "media_key": "3_2113213361957855232"
+          },
+          {
+            "media_key": "3_2113213361991430144"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 23469,
+          "like_count": 91,
+          "quote_count": 5,
+          "reply_count": 44,
+          "retweet_count": 27
+        },
+        "reply_settings": "everyone",
+        "text": "因为我的号都被解封了，非常高兴，特此来发个帖子。希望大家可以帮我转帖以及和我扩列喵🥺\n另外我会在互转发里随机抽几个眼熟的人给TA画无偿w。数量不限，感谢你看到这里呀💕 https://t.co/ws7ojUi5Zq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-09-13T16:31:38.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Beijing, Beijing, China",
+              "geo": {
+                "coordinates": [
+                  116.39723,
+                  39.9075
+                ],
+                "type": "Point"
+              },
+              "locality": "Beijing",
+              "region": "Beijing"
+            }
+          ]
+        },
+        "description": "TG:@gongzisama\n账号回来了 主号@xx1012000456\nod和策划药圈子的科普博主，药师、策划师、律师和准医师一体机\n提问箱：https://t.co/lzROBqcGVd 大概几天统一回复一次\n策划药官方：@mingrentangRC\n名人堂RC开始出品，零售业务可咨询沐雨，也可联系我",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 3,
+                "username": "gongzisama"
+              },
+              {
+                "end": 36,
+                "start": 23,
+                "username": "xx1012000456"
+              },
+              {
+                "end": 127,
+                "start": 113,
+                "username": "mingrentangRC"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/gongzisama",
+                "end": 95,
+                "expanded_url": "http://ngl.link/gongzisama",
+                "start": 72,
+                "url": "https://t.co/lzROBqcGVd"
+              }
+            ]
+          }
+        },
+        "id": "1701997020469399552",
+        "is_identity_verified": false,
+        "location": "北京",
+        "most_recent_tweet_id": "2114388294041841730",
+        "name": "x-square 「公子」一世",
+        "pinned_tweet_id": "2082473811677737306",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077781062726651904/aWfzE-lw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 551,
+          "following_count": 388,
+          "like_count": 69,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 244
+        },
+        "url": "",
+        "username": "gongzisama1",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-29T20:10:04.000Z",
+        "description": "@mzmorz8964直到死后的人生都给你",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 11,
+                "start": 0,
+                "username": "mzmorz8964"
+              }
+            ]
+          }
+        },
+        "id": "2071687393888112640",
+        "is_identity_verified": false,
+        "location": "天空",
+        "most_recent_tweet_id": "2114364792693719148",
+        "name": "优优yuu",
+        "pinned_tweet_id": "2113213381331345655",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071687393888112640/1792547438",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100392911653556224/rwfMRr1y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 385,
+          "following_count": 225,
+          "like_count": 348,
+          "listed_count": 0,
+          "media_count": 14,
+          "tweet_count": 329
+        },
+        "url": "",
+        "username": "yuu00u00",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

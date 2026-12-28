@@ -1,0 +1,327 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1701997020469399552",
+    "conversation_id": "2109995321724146078",
+    "created_at": "2026-10-13T13:11:01.000Z",
+    "display_text_range": [
+      0,
+      3
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T14:11:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109995321724146078"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/KawaiiQwQsama/…",
+          "end": 27,
+          "expanded_url": "https://twitter.com/KawaiiQwQsama/status/2109295866679071043",
+          "start": 4,
+          "url": "https://t.co/IVy4Suz8Qu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109995321724146078",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109295866679071043",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "支持下 https://t.co/IVy4Suz8Qu"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1920,
+        "media_key": "3_2109295843257753600",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUW5ZNeWIAAYXoL.jpg",
+        "width": 1440
+      },
+      {
+        "height": 1919,
+        "media_key": "3_2109295843236884481",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUW5ZNZXsAEymE4.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1701997020469399552",
+        "conversation_id": "2109995321724146078",
+        "created_at": "2026-10-13T13:11:01.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T14:11:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109995321724146078"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/KawaiiQwQsama/…",
+              "end": 27,
+              "expanded_url": "https://twitter.com/KawaiiQwQsama/status/2109295866679071043",
+              "start": 4,
+              "url": "https://t.co/IVy4Suz8Qu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109995321724146078",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109295866679071043",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "支持下 https://t.co/IVy4Suz8Qu"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109295843257753600",
+            "3_2109295843236884481"
+          ]
+        },
+        "author_id": "2103458884392562688",
+        "conversation_id": "2109295866679071043",
+        "created_at": "2026-10-11T14:51:38.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T15:51:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109295866679071043"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 17,
+              "start": 11,
+              "tag": "吊带袜天使"
+            },
+            {
+              "end": 21,
+              "start": 18,
+              "tag": "制服"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/TkbNyGydxa",
+              "end": 45,
+              "expanded_url": "https://x.com/KawaiiQwQsama/status/2109295866679071043/photo/1",
+              "media_key": "3_2109295843257753600",
+              "start": 22,
+              "url": "https://t.co/TkbNyGydxa"
+            },
+            {
+              "display_url": "pic.x.com/TkbNyGydxa",
+              "end": 45,
+              "expanded_url": "https://x.com/KawaiiQwQsama/status/2109295866679071043/photo/1",
+              "media_key": "3_2109295843236884481",
+              "start": 22,
+              "url": "https://t.co/TkbNyGydxa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109295866679071043",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109295843257753600"
+          },
+          {
+            "media_key": "3_2109295843236884481"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 699,
+          "like_count": 30,
+          "quote_count": 7,
+          "reply_count": 5,
+          "retweet_count": 8
+        },
+        "reply_settings": "everyone",
+        "text": "S妹是谁的妈妈呀😈\n #吊带袜天使 #制服 https://t.co/TkbNyGydxa"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-09-13T16:31:38.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Beijing, Beijing, China",
+              "geo": {
+                "coordinates": [
+                  116.39723,
+                  39.9075
+                ],
+                "type": "Point"
+              },
+              "locality": "Beijing",
+              "region": "Beijing"
+            }
+          ]
+        },
+        "description": "TG:@gongzisama\n账号回来了 主号@xx1012000456\nod和策划药圈子的科普博主，药师、策划师、律师和准医师一体机\n提问箱：https://t.co/lzROBqcGVd 大概几天统一回复一次\n策划药官方：@mingrentangRC\n名人堂RC开始出品，零售业务可咨询沐雨，也可联系我",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 3,
+                "username": "gongzisama"
+              },
+              {
+                "end": 36,
+                "start": 23,
+                "username": "xx1012000456"
+              },
+              {
+                "end": 127,
+                "start": 113,
+                "username": "mingrentangRC"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/gongzisama",
+                "end": 95,
+                "expanded_url": "http://ngl.link/gongzisama",
+                "start": 72,
+                "url": "https://t.co/lzROBqcGVd"
+              }
+            ]
+          }
+        },
+        "id": "1701997020469399552",
+        "is_identity_verified": false,
+        "location": "北京",
+        "most_recent_tweet_id": "2109995321724146078",
+        "name": "x-square 「公子」一世",
+        "pinned_tweet_id": "2082473811677737306",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077781062726651904/aWfzE-lw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 550,
+          "following_count": 400,
+          "like_count": 69,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 244
+        },
+        "url": "",
+        "username": "gongzisama1",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-25T12:19:28.000Z",
+        "description": "地雷系女子 有🚪88口令直接发or赞赏 原号8kfo\n 出原味袜orCOS服 闲置鞋 \n 四爱女S 状态之下可收锁奴 atm奴 刑奴…..各种\n私信已读不回磨磨唧唧会毕业",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/KawaiiYukari",
+                "end": 23,
+                "expanded_url": "https://t.me/KawaiiYukari",
+                "start": 0,
+                "url": "https://t.co/Eju3QGUTq4"
+              }
+            ]
+          }
+        },
+        "id": "2103458884392562688",
+        "is_identity_verified": false,
+        "location": "距离你1.3k m",
+        "most_recent_tweet_id": "2109988079834448144",
+        "name": "牧濑由香里",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2103458884392562688/1790338889",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103459623990968321/rFq9GP7c_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 506,
+          "following_count": 45,
+          "like_count": 894,
+          "listed_count": 2,
+          "media_count": 41,
+          "tweet_count": 303
+        },
+        "url": "https://t.co/Eju3QGUTq4",
+        "username": "KawaiiQwQsama",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
