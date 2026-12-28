@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-28T23:47:11",
+  "last_updated": "2026-12-28T23:47:35",
   "html": {
     "https://web.archive.org/web/20260716152707if_/https://twitter.com/gongzisama1/status/2077777052544233565": {
       "status": "done",
@@ -3355,16 +3355,20 @@
       "last_updated": "2026-10-08T19:47:14"
     },
     "https://pbs.twimg.com/profile_images/2103459623990968321/rFq9GP7c_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261013131101_twitter_com_gongzisama1_status_2109995321724146078.json"
-      ]
+      ],
+      "last_updated": "2026-12-28T23:47:30"
     },
     "https://pbs.twimg.com/profile_images/2100392911653556224/rwfMRr1y_normal.jpg": {
-      "status": "unknown",
+      "status": "failed_all",
       "referenced_by": [
         "20261025160707_twitter_com_gongzisama1_status_2114388294041841730.json"
-      ]
+      ],
+      "last_updated": "2026-12-28T23:47:35",
+      "last_reason": "HTTPError: 404 Client Error: NOT FOUND for url: https://web.archive.org/web/20261025160707if_/https://pbs.twimg.com/profile_images/2100392911653556224/rwfMRr1y_normal.jpg",
+      "miss_count": 1
     }
   },
   "media": {
@@ -6572,7 +6576,7 @@
       "last_updated": "2026-10-08T19:47:14"
     },
     "20261013131101_twitter_com_gongzisama1_status_2109995321724146078.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HUW5ZNeWIAAYXoL.jpg",
@@ -6584,10 +6588,10 @@
           "https://pbs.twimg.com/profile_images/2103459623990968321/rFq9GP7c_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-28T23:47:11"
+      "last_updated": "2026-12-28T23:47:30"
     },
     "20261025160707_twitter_com_gongzisama1_status_2114388294041841730.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HVOkW0BaIAAzBbR.jpg",
@@ -6601,7 +6605,7 @@
           "https://pbs.twimg.com/profile_images/2100392911653556224/rwfMRr1y_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-28T23:47:11"
+      "last_updated": "2026-12-28T23:47:35"
     }
   }
 }
